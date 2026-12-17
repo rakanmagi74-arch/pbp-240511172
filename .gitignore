@@ -1,0 +1,5 @@
+*.msi
+*.zip
+bin/
+obj/
+target/
